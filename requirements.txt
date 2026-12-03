@@ -1,0 +1,5 @@
+pyTelegramBotAPI>=4.26.0,<5
+requests>=2.32.0
+Pillow>=10.1.0
+--extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+llama-cpp-python>=0.3.8
